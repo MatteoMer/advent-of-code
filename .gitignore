@@ -1,0 +1,12 @@
+# Zig build outputs
+zig-cache/
+.zig-cache/
+zig-out/
+
+# Compiled binaries and objects
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.exe
